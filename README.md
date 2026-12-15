@@ -1,2 +1,3 @@
 [![competition](https://make.fun/badge/boost-x-daily-20261214-2000.svg)](https://make.fun/bounty/boost-x-daily-20261214-2000) [![rank](https://make.fun/badge/boost-x-daily-20261214-2000/AAA0831/makefun-boost-x-20261215/rank.svg)](https://make.fun/bounty/boost-x-daily-20261214-2000) [![reward](https://make.fun/badge/boost-x-daily-20261214-2000/AAA0831/makefun-boost-x-20261215/reward.svg)](https://make.fun/bounty/boost-x-daily-20261214-2000)
-Entry for https://make.fun/bounty/boost-x-daily-20261214-2000 — POSTS.json lists the X posts; main.ts copies it to /output.
+
+Entry for https://make.fun/bounty/boost-x-daily-20261214-2000 — POSTS.json lists the X posts; main.ts validates it and copies it to /output, resolving the file from /bot first because grading runs start in /.
